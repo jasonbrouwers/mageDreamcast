@@ -11,7 +11,7 @@ The list for this game is mostly 6th edition plus a grab bag of additional cards
 
 ## Why did you do this?
 
-I really like Dreamcast format and wanted a more convinent way to mess around with it. This is a very interesting format that is mostly low powered, slow paced MTG with some wild outliers such as Mox Diamond and Swords to Plowshares
+I really like Dreamcast format and wanted a more convenient way to mess around with it. This is a very interesting format that is mostly low powered, slow paced MTG with some wild outliers such as Mox Diamond and Swords to Plowshares
 
 ## How do I use the new format?
 
@@ -20,3 +20,7 @@ Select "Constructed - Dreamcast" under Deck Type and "Two Player Duel" under gam
 ## How was this programmed?
 
 I can't talk to the base Xmage project but my additions were coded by hand
+
+## Got any tips?
+
+Arden Angel is quite powerful in long, controlling matchups. Also this game has a fully functional enchantress package in it but not really a way to win with that.
