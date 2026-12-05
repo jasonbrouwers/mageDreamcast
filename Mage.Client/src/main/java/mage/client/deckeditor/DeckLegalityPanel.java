@@ -1,5 +1,12 @@
 package mage.client.deckeditor;
 
+import java.util.Arrays;
+import java.util.stream.Stream;
+
+import javax.swing.JButton;
+
+import org.apache.log4j.Logger;
+
 import mage.cards.Card;
 import mage.cards.decks.Deck;
 import mage.cards.decks.DeckValidator;
@@ -8,12 +15,22 @@ import mage.cards.mock.MockSplitCard;
 import mage.client.components.BracketLegalityLabel;
 import mage.client.components.EdhPowerLevelLegalityLabel;
 import mage.client.components.LegalityLabel;
-import mage.deck.*;
-import org.apache.log4j.Logger;
-
-import javax.swing.*;
-import java.util.Arrays;
-import java.util.stream.Stream;
+import mage.deck.Brawl;
+import mage.deck.CanadianHighlander;
+import mage.deck.Commander;
+import mage.deck.Dreamcast;
+import mage.deck.EuropeanHighlander;
+import mage.deck.Frontier;
+import mage.deck.Historic;
+import mage.deck.HistoricalType2;
+import mage.deck.Legacy;
+import mage.deck.Modern;
+import mage.deck.Oathbreaker;
+import mage.deck.Pauper;
+import mage.deck.PennyDreadfulCommander;
+import mage.deck.Pioneer;
+import mage.deck.Standard;
+import mage.deck.Vintage;
 
 
 /**
@@ -100,7 +117,7 @@ public class DeckLegalityPanel extends javax.swing.JPanel {
                 // common
                 new Commander(), new Oathbreaker(), new Brawl(),
                 // other
-                new Frontier(), new HistoricalType2(), new PennyDreadfulCommander(), new EuropeanHighlander(), new CanadianHighlander()
+                new Frontier(), new HistoricalType2(), new PennyDreadfulCommander(), new EuropeanHighlander(), new CanadianHighlander(), new Dreamcast()
                 // not used: new Eternal(), new Momir(), new TinyLeaders()
         ).forEach(this::addLegalityLabel);
 
